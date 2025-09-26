@@ -1,21 +1,37 @@
-// App.js
-import React from 'react';
-import { SafeAreaView, StyleSheet } from 'react-native';
-// import CounterApp from './CounterApp'; // Commented out
-import ColorChangerApp from './ColorChangerApp'; // Imported instead
+/*import React from 'react';
+import { StatusBar } from 'expo-status-bar';
+import { StyleSheet, View } from 'react-native';
+
+import ColorChangerApp from './ColorChangerApp';
+import CounterApp from './CounterApp.js';
 
 const App = () => {
   return (
-    <SafeAreaView style={styles.container}>
+    <View style={styles.container}>
+      
+      <CounterApp />
       <ColorChangerApp />
-    </SafeAreaView>
+      
+      <StatusBar style="auto" />
+    </View>
   );
-};
+}
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
+    flex: 1, 
   },
 });
+export default App;*/
+import {SafeAreaView} from 'react-native'
+import CommentApp from './CommentApp'
+import Messenger from './Messenger'
 
-export default App;
+export default function App(){
+  return(
+    <SafeAreaView style={{flex: 1}}>
+      <Messenger/>
+      <CommentApp/>
+    </SafeAreaView>
+    )
+}
